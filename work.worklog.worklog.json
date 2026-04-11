@@ -30,8 +30,8 @@
               {
                   "type": "git",
                   "url": "https://github.com/macsplit/Work.Log.git",
-                  "tag": "v1.0.1",
-                  "commit": "d6336bd8edf10fe21ca5927cb0c0be656edd72bd"
+                  "tag": "v1.0.2",
+                  "commit": "d5fc09cdede835d1653930d4772fb2fee3249be1"
               }
           ]
       }
