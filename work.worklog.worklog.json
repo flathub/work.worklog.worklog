@@ -31,7 +31,7 @@
                   "type": "git",
                   "url": "https://github.com/macsplit/Work.Log.git",
                   "tag": "v1.1.0",
-                  "commit": "https://github.com/flathub/work.worklog.worklog.git"
+                  "commit": "7d8608f61ff9001c004770341fe7debeef81dece"
               }
           ]
       }
