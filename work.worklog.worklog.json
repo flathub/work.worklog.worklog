@@ -1,7 +1,7 @@
 {
     "app-id": "work.worklog.worklog",
     "runtime": "org.kde.Platform",
-    "runtime-version": "5.15-25.08",
+    "runtime-version": "6.12",
     "sdk": "org.kde.Sdk",
     "command": "worklog-desktop",
     "finish-args": [
@@ -30,8 +30,8 @@
               {
                   "type": "git",
                   "url": "https://github.com/macsplit/Work.Log.git",
-                  "tag": "v1.0.2",
-                  "commit": "d5fc09cdede835d1653930d4772fb2fee3249be1"
+                  "tag": "v1.1.0",
+                  "commit": "https://github.com/flathub/work.worklog.worklog.git"
               }
           ]
       }
